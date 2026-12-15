@@ -37,13 +37,14 @@ It Honors The Common History, Cultural Connections, And Brotherhood Of Turkic Na
 
 ## 📚 Exercises
 
-This Section Contains Practical Exercises And Course Projects Developed Throughout The Agentic AI And AI Agents Learning Journey.
+This Section Contains Practical Exercises, Course Projects, And Technical Guides Developed Throughout The Agentic AI And AI Agents Learning Journey.
 
-The Materials Are Organized Into Three Categories:
+The Materials Are Organized Into Four Categories:
 
 - **Instructor Exercises:** Exercises And Code Examples Provided By The Course Instructor.
 - **My Exercises:** Personally Solved, Modified, Extended, Or Experimentally Developed Exercises.
 - **Course Projects:** Projects With Specific Goals And Requirements Introduced Throughout The Course.
+- **Practical Guides:** General Guides And Instructions For Working With Agentic AI Tools, Technologies, And Frameworks.
 
 The Collection Grows Gradually As New Concepts Are Learned And Practiced.
 
